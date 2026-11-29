@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a reproducible problem with Creator Metrics
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach private exports, credentials, payment information, or personal data. Use a small synthetic CSV example instead.
+  - type: textarea
+    id: issue
+    attributes:
+      label: What happened?
+      description: Describe the behavior you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include a minimal synthetic CSV and the command you ran.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Creator Metrics version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: 3.12
+    validations:
+      required: true

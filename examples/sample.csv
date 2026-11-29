@@ -1,3 +1,7 @@
-date,views,clicks,purchases,revenue,refunds,disputes,ad_spend
-2026-01-01,10000,250,12,179.88,1,0,30
-2026-01-02,8000,180,8,119.92,0,1,25
+date,platform,campaign,views,clicks,purchases,revenue,refunds,refund_amount,disputes,ad_spend,processing_fees
+2026-11-01,TikTok,Money Mindset,18000,420,18,269.82,1,14.99,0,42.00,8.10
+2026-11-02,TikTok,Money Mindset,22000,510,22,329.78,1,14.99,1,48.00,9.90
+2026-11-01,Instagram,Money Mindset,12500,390,15,224.85,0,0.00,0,35.00,6.75
+2026-11-02,Instagram,Creator Habits,9000,270,9,134.91,1,14.99,0,25.00,4.05
+2026-11-03,YouTube,Creator Habits,15000,180,6,89.94,0,0.00,0,10.00,2.70
+2026-11-04,YouTube,Money Mindset,11000,165,8,119.92,0,0.00,0,12.00,3.60
